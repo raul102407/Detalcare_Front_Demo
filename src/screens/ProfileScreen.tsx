@@ -15,7 +15,7 @@ export default function ProfileScreen() {
           <div className="w-16 h-16 rounded-full border-2 border-primary-container p-0.5">
             <img 
               className="w-full h-full rounded-full object-cover shadow-sm" 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9AE1Pj-HKb4dMgvaNtYLSazKX7_a42X1Z659C83d8-dJZbhU1OP9cWk_OYC8LFSWrTy8XnkVcRPZbFuFtnf-LON03-kR8T2-iL97eJwOhza58ibTXMp-pQeNv6GjWJRHFk4JGBKOtM6c4YfPbUyHYYWxZLaWqahionrKwhQFuRNXG8Tfkwy_KlHoC1JFZoNeWuh0r6p4wExzY49zGldKwqA9UrzrEQtT2mTS0wMnsh4lXWQOqQdx7GlCGX0nk7oi3MHkzQuBL-F4" 
+              src="/images/profile-avatar.jpg" 
               alt="Alex Thompson" 
             />
           </div>
@@ -41,9 +41,9 @@ export default function ProfileScreen() {
             <span className="text-4xl font-bold">2,450</span>
             <span className="text-sm opacity-80">积分</span>
           </div>
-          <button className="inline-flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg text-xs font-bold hover:bg-surface-container-highest transition-all active:scale-95">
+          <Link to="/registration" className="inline-flex items-center gap-2 bg-white text-primary px-4 py-2 rounded-lg text-xs font-bold hover:bg-surface-container-highest transition-all active:scale-95">
             <Share2 className="w-4 h-4" /> 邀请好友
-          </button>
+          </Link>
         </div>
       </section>
 
@@ -138,16 +138,6 @@ export default function ProfileScreen() {
             </div>
             <Settings className="w-5 h-5 text-outline rotate-[-90deg]" />
           </button>
-          <div className="h-[1px] bg-slate-50 mx-4"></div>
-          <Link to="/registration" className="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors">
-            <div className="flex items-center gap-4">
-              <div className="w-10 h-10 rounded-lg bg-green-50 text-green-600 flex items-center justify-center">
-                <HeartPulse className="w-6 h-6" />
-              </div>
-              <span className="font-medium">更新牙齿状况</span>
-            </div>
-            <Settings className="w-5 h-5 text-outline rotate-[-90deg]" />
-          </Link>
           <div className="h-[1px] bg-slate-50 mx-4"></div>
           <button className="w-full flex items-center justify-between p-4 hover:bg-slate-50 transition-colors">
             <div className="flex items-center gap-4">

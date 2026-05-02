@@ -128,7 +128,7 @@ export default function AppointmentsScreen() {
           
           <div className="bg-white rounded-xl p-4 shadow-sm border-l-4 border-l-primary flex gap-4">
             <div className="w-20 h-20 rounded-lg overflow-hidden bg-slate-100 flex-shrink-0">
-              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuY8D9ZPLpmpXDaiXVyFQj2W9ZjtJHRaG3dEBl6aAPsBjywBYxwzPBAVkcf6B-vw7cV6ge5qpXdsN-mPhbfS0qF538vLdCbBzophA-8Ik3nx1Cs38iRPSimn-rpl95pCvWu3YthoiIuO-0ok62KLbq408BU8Y3mPKpojno_EeOWKz4OlAGFPR2IfHcMqIgZPOrNvI8WQJ7QcdUkpMxuRyG3kCBKox91K90zdyEn5Uis4qYBdB3K2j1gL_Tq7zoGuQjY2qd7bdekmE" alt="Product" className="w-full h-full object-cover" />
+              <img src="/images/booking-product.jpg" alt="Product" className="w-full h-full object-cover" />
             </div>
             <div className="flex-1">
               <div className="flex justify-between items-start mb-1">

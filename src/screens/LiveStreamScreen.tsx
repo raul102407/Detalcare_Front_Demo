@@ -32,7 +32,7 @@ export default function LiveStreamScreen() {
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-full border-2 border-primary/50 p-0.5 overflow-hidden">
             <img 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFh0b0D5LO2oxiJVU-J-io_cWHvZ1V6Vr1L6bFZ3Fb18jaobLxX1v-zr3K5grnrtRayQw1pn401z26HAcyoN-eiZRgvhaa7S_PtV1hWcZ3wbX_-Z4ulccd3nxXdU19XDZu_Id_cJR0CDVlbi2HAsn04DjKNsQoiaLr9fYK5DItu6OE4Fzt0toBpaWgy7ebTyMY34s5wApexT1uZIKu_w-LdZFVbxlyWsTQYHzCXRRtww4_0Ahv7Sht0EBaIZYsWIGHUC8kDk1Nmyk" 
+              src="/images/live-main.jpg" 
               alt="Doctor" 
             />
           </div>
@@ -61,7 +61,7 @@ export default function LiveStreamScreen() {
       <div className="flex-1 relative bg-slate-900 overflow-hidden">
         <img 
           className="w-full h-full object-cover" 
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJjT8X1eSl0bM7q-gMrwkQiUUkI83tTJ6i6RqppY10mJYKpy9bsDbjBN1-7J-F8wwxNJrRN7azCpMa8oxpU86CTnAnmQ3-fS6nMu0_IR6d4WikkTog9swp7HiZcr9xn6iz1h1rkAWBcYvWgOUNyk1BKb3juF7uPIx83lzu4me2yLmANbSQGBTPHZz0NgUpa0I-QKz6t54m1NgxgYYIV9XbviyEeoxcZHEatti7iGr3t3PmP7CMBwUnULX1GjwX_oFjQHXNBY_ySYo" 
+          src="/images/live-bg.jpg" 
           alt="Video Feed"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20"></div>
@@ -80,7 +80,7 @@ export default function LiveStreamScreen() {
             <p className="text-sm font-bold text-on-surface">“为了达到最佳效果，我应该多久更换一次矫治器？”</p>
             <div className="flex items-center gap-2 mt-3">
               <div className="w-5 h-5 rounded-full bg-slate-200 overflow-hidden">
-                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzs2Dp6n-iBIuPjKVwrxlQfaJdJQ_EmWMFltFgygAYDyggSjXuoBpdtUhujGEu1H-gSakIwlnBQsUE8PXVFTZAueFJhdZnUe2D3bgQJjkb8eRiur8-eudzytH1IWjfRx9PcP9q6FaK5Q97y4m6P-EP-tDIp3RDn56Ts6NQP1Lv9KfjzOtWnGjUr0-2z2CbVUPqvu6C-f9G5EXUW4XEfsywxb6TU2a8lcqwNcLVs0fy3eqqtrG0sHWAqPu5lBeOrJFBd6L8z-I6KtY" alt="user" />
+                <img src="/images/user-avatar-1.jpg" alt="user" />
               </div>
               <span className="text-[10px] text-outline font-medium">124 人正在输入...</span>
             </div>
@@ -114,7 +114,7 @@ export default function LiveStreamScreen() {
             <div className="w-16 h-16 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden">
               <img 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFbNtt79caLPW0zHpL1uSe6TQhEzk_UwLKciClhNyxzZ0tw0YHvsqx5jFzTB2cFyiGbOP5V9dVp1vC5nOsSntLOwXfSsBfGwdXW3pSltrHo1yZNtKitnVLNDzR_4I2vPfGGnqUU3mJe17dGYGTulNE-g9cW449hKle4C1ntWua82f-S2-QmDLJbyMNSX3qMY4iz2sJjlQX0rJr0BMDJxtQDeXKeZ5AsBJCJF6sMtt3kzTwYxGg7dw6rkCHK8oC3yjbVrTawm0j2jk" 
+                src="/images/booking-product.jpg" 
                 alt="Product" 
               />
             </div>
@@ -152,7 +152,7 @@ export default function LiveStreamScreen() {
             <div key={msg.id} className={cn("flex gap-3", msg.isSystem && "justify-center")}>
               {!msg.isSystem && (
                 <div className="w-8 h-8 rounded-full bg-slate-200 flex-shrink-0 overflow-hidden">
-                  <img src="https://i.pravatar.cc/100" alt="avatar" />
+                  <img src="/images/user-avatar-2.jpg" alt="avatar" />
                 </div>
               )}
               <div className={cn("max-w-[80%]", msg.isSystem && "w-full")}>
