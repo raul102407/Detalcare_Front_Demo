@@ -1,0 +1,29 @@
+@echo off
+echo 正在下载图片...
+echo.
+
+REM 创建目录
+if not exist "images" mkdir images
+
+REM 提示用户手动下载
+echo ========================================
+echo 请手动下载以下图片：
+echo.
+echo 1. live-1.jpg
+echo    链接: https://lh3.googleusercontent.com/aida-public/AB6AXuDSX4ycztB3IVkWN9IC_Y58FYNKgB8wsaOjaUHhigBUQKJeflL7ZSmFF739sTsSC1Pc_CD_ylCRyzEKTwJIwZqMNkj5_1vqJr9VzZPU49YM49J7lp8T1Xky_TX5JN0Z7ok2s3DmkfUvsCsCq3r-ST83mZ3nEIDoLWA__M2FhhCu6eeQO-H2cwGtLmfZR_wR8W4K6EPqYpWWkmwR5ZVq7gRY50qIRHdAYN5SRrvp4_IP2VQlo00JWgnDNfwUlOLDbTiLx8fUZAfYFxE
+echo.
+echo 2. live-2.jpg
+echo    链接: https://lh3.googleusercontent.com/aida-public/AB6AXuAfBDzdZGc9g7ovx5kRuQy6u5YK_fRUfB92hJNAH5fEX5EAxKTBhM2j7epiQuiz9xNSz7S-fZHMoroNnHjdD8kQwRk2mE6RgDU-Uy28Xve8XnQnIES7jrhwBMQkqnJp5scyrsNjRcwnuMkvCgbGmZLkybc0X_yXDMHom8ddD9x-zSwmKZ_ha4UHcxMwi_mEpI6TP1j6GT-4XgXdLIFCoUJSEtgfFkjDtPgC92ioisYJ1bXjLfAbOjI8Q3WeyQWMG4dLPAraCZkkIGQ
+echo.
+echo 3. project-1.jpg
+echo    链接: https://lh3.googleusercontent.com/aida-public/AB6AXuAq7VEVBuVckwS9hWAVHqiDdPdktucBtYWGc3gEfjPJOk0cKiDczD55CPdbT1m_6K76leHqdStlnXARaXJuBonQWTFC3tTy9LVd_B-7UZ4t9vcVAIoLQUfvm07rSixSJ98QQBLuMksVy-f3cx19GVbyqsgDSnIWRih1tBzP9dVn0N5EmeCMvTq0pdIrCQHH-5S-MlgUNnYcga5_OzpVof4YpdXwqRhXYVMRu4pRbmsE3KFfFJNwRmMJ16dH2Y0I8OHNykgb2-ZPTII
+echo.
+echo 4. project-2.jpg
+echo    链接: https://lh3.googleusercontent.com/aida-public/AB6AXuDD5VxsugzAbOAqPWjZMkYUDwD72-u4d6mWjUYuu_GPXpBvf0Cza4S4DtEHj5FgeYL_Qco2afxW9s97X0tQf6tIgNkj0ydpGqAQ887FxjGDanAJhQF425ZoaCloeQQ_vzEkJV5rc_YyzPnZgKeKMf9wja0ozsxNBy4JbPEDgmRFyjrKIlCFn3NFu7tYja_OiTOmH5PH903hz-vX_Ub48EggF8AeZGXKyvxiHmNyotJSXuAU4-j9OyPSzddOG4PiJZc4chiaoDj5M9o
+echo.
+echo ========================================
+echo 下载完成后，将图片保存到 images 文件夹
+echo 然后按任意键打开 demo.html
+echo.
+pause
+start demo.html
